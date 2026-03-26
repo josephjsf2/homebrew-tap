@@ -1,6 +1,6 @@
 cask "certificate" do
-  version "0.3.3"
-  sha256 "3abdc1dfa7459b5f0d47f982417e29f1b68a8d9360ba92a081c541e152b3a84d"
+  version "0.4.0"
+  sha256 "d3edeb5c303fdb7509715044f2c900220de4b1d62983fbad43e4b384d8daf680"
 
   url "https://github.com/josephjsf2/certificate/releases/download/v#{version}/certificate-macos.zip"
   name "CSR工具"
